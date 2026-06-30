@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carlos Mazo — Portafolio</title>
+  <meta name="description"
+    content="Portafolio personal de Carlos, estudiante de Ingeniería Informática. Desarrollador Java, Android y entusiasta de Linux.">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body data-theme="dark">
+
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <!-- ================= TITLE BAR (NAV) ================= -->
+  <header class="titlebar">
+    <div class="titlebar-left">
+      <span class="dot dot-red" aria-hidden="true"></span>
+      <span class="dot dot-yellow" aria-hidden="true"></span>
+      <span class="dot dot-green" aria-hidden="true"></span>
+      <span class="titlebar-path">~/portafolio</span>
+    </div>
+
+    <nav class="tab-bar" id="tab-bar" aria-label="Navegación principal">
+      <button class="tab active" data-target="inicio">inicio<span class="ext">.html</span></button>
+      <button class="tab" data-target="sobre-mi">sobre-mi<span class="ext">.md</span></button>
+      <button class="tab" data-target="habilidades">habilidades<span class="ext">.json</span></button>
+      <button class="tab" data-target="proyectos">proyectos<span class="ext">.js</span></button>
+      <button class="tab" data-target="contacto">contacto<span class="ext">.txt</span></button>
+    </nav>
+
+    <div class="titlebar-right">
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Cambiar tema claro/oscuro"
+        aria-pressed="false">
+        <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          aria-hidden="true">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path
+            d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41">
+          </path>
+        </svg>
+        <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"></path>
+        </svg>
+      </button>
+      <button class="icon-btn" id="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile tab drawer -->
+  <nav class="tab-drawer" id="tab-drawer" aria-label="Navegación móvil">
+    <button class="drawer-tab active" data-target="inicio">inicio.html</button>
+    <button class="drawer-tab" data-target="sobre-mi">sobre-mi.md</button>
+    <button class="drawer-tab" data-target="habilidades">habilidades.json</button>
+    <button class="drawer-tab" data-target="proyectos">proyectos.js</button>
+    <button class="drawer-tab" data-target="contacto">contacto.txt</button>
+  </nav>
+
+  <main id="main">
+
+    <!-- ================= HERO / INICIO ================= -->
+    <section class="section hero" id="inicio" data-section>
+      <p class="breadcrumb">~/portafolio/<span>inicio.html</span></p>
+      <div class="section-body">
+        <div class="gutter" aria-hidden="true"></div>
+        <div class="content hero-grid">
+          <div class="hero-text">
+            <p class="code-comment">// Hola, soy</p>
+            <h1 class="hero-name">Carlos <span class="placeholder-tag"
+                title="Reemplaza con tu apellido real">[Apellido]</span></h1>
+            <p class="code-line"><span class="kw">const</span> <span class="var">rol</span> <span class="op">=</span>
+              <span class="str">"Estudiante de Ingeniería Informática"</span><span class="op">;</span>
+            </p>
+            <p class="hero-bio">Construyo aplicaciones con Java y la web, y configuro cada detalle de mi propio entorno
+              Linux. Me interesa el desarrollo backend, las bases de datos y crear software que funcione bien de verdad.
+            </p>
+            <span class="badge">
+              <svg class="badge-dot" viewBox="0 0 8 8" aria-hidden="true">
+                <circle cx="4" cy="4" r="4"></circle>
+              </svg>
+              Disponible para proyectos remotos
+            </span>
+            <div class="hero-actions">
+              <button class="btn btn-primary" data-target="proyectos">Ver proyectos <span
+                  aria-hidden="true">→</span></button>
+              <button class="btn btn-ghost" data-target="contacto">Contactar</button>
+            </div>
+          </div>
+          <div class="hero-avatar">
+            <img src="assets/images/avatar-placeholder.svg"
+              alt="Avatar de Carlos — reemplaza esta imagen por tu foto real" width="220" height="220">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SOBRE MI ================= -->
+    <section class="section" id="sobre-mi" data-section>
+      <p class="breadcrumb">~/portafolio/<span>sobre-mi.md</span></p>
+      <div class="section-body">
+        <div class="gutter" aria-hidden="true"></div>
+        <div class="content">
+          <h2 class="section-title"><span class="hash">#</span> Sobre mí</h2>
+          <p class="section-text">
+            Soy estudiante de Ingeniería Informática en la Universidad Nacional "Siglo XX" (Bolivia).
+            Uso Arch Linux como sistema operativo principal y disfruto personalizar cada parte de mi entorno
+            de trabajo. Me enfoco en Java —tanto en escritorio como en Android— y en el diseño de bases de
+            datos, sin dejar de lado la web cuando un proyecto lo necesita. Aprendo mejor construyendo cosas
+            reales, probando, rompiendo y volviendo a armar hasta que funcionan como deben.
+          </p>
+          <div class="fact-grid">
+            <div class="fact-card">
+              <span class="fact-key">educacion</span>
+              <span class="fact-value">Ingeniería Informática · UNSXX</span>
+            </div>
+            <div class="fact-card">
+              <span class="fact-key">sistema</span>
+              <span class="fact-value">Arch Linux</span>
+            </div>
+            <div class="fact-card">
+              <span class="fact-key">enfoque</span>
+              <span class="fact-value">Backend · Apps Android</span>
+            </div>
+            <div class="fact-card">
+              <span class="fact-key">disponibilidad</span>
+              <span class="fact-value">Remoto / Híbrido</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= HABILIDADES ================= -->
+    <section class="section" id="habilidades" data-section>
+      <p class="breadcrumb">~/portafolio/<span>habilidades.json</span></p>
+      <div class="section-body">
+        <div class="gutter" aria-hidden="true"></div>
+        <div class="content">
+          <h2 class="section-title"><span class="hash">#</span> Habilidades</h2>
+          <div class="json-block">
+            <p class="json-line">{</p>
+
+            <div class="skill-group">
+              <p class="json-key">"lenguajes"<span class="op">:</span> [</p>
+              <div class="tag-row">
+                <span class="tag">Java</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">SQL</span>
+                <span class="tag">HTML &amp; CSS</span>
+              </div>
+              <p class="json-line">],</p>
+            </div>
+
+            <div class="skill-group">
+              <p class="json-key">"herramientas"<span class="op">:</span> [</p>
+              <div class="tag-row">
+                <span class="tag">VS Code</span>
+                <span class="tag">NetBeans</span>
+                <span class="tag">Git</span>
+                <span class="tag">VirtualBox</span>
+              </div>
+              <p class="json-line">],</p>
+            </div>
+
+            <div class="skill-group">
+              <p class="json-key">"sistemas_y_datos"<span class="op">:</span> [</p>
+              <div class="tag-row">
+                <span class="tag">Arch Linux</span>
+                <span class="tag">MySQL</span>
+                <span class="tag">Android (Java)</span>
+              </div>
+              <p class="json-line">]</p>
+            </div>
+
+            <p class="json-line">}</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROYECTOS ================= -->
+    <section class="section" id="proyectos" data-section>
+      <p class="breadcrumb">~/portafolio/<span>proyectos.js</span></p>
+      <div class="section-body">
+        <div class="gutter" aria-hidden="true"></div>
+        <div class="content">
+          <h2 class="section-title"><span class="hash">#</span> Proyectos</h2>
+          <p class="section-text small">Edita estas tarjetas con tus proyectos reales y enlaces a sus repositorios.</p>
+
+          <div class="projects-grid">
+
+            <article class="project-card">
+              <p class="fn-signature"><span class="kw">function</span> <span class="fn">clonSpotify</span>() {</p>
+              <div class="project-body">
+                <p class="project-desc">Interfaz inspirada en Spotify construida con HTML, CSS y JavaScript: lista de
+                  reproducción, controles de audio y diseño responsivo.</p>
+                <div class="tag-row">
+                  <span class="tag tag-sm">HTML</span>
+                  <span class="tag tag-sm">CSS</span>
+                  <span class="tag tag-sm">JavaScript</span>
+                </div>
+                <div class="project-links">
+                  <a href="#" class="project-link">Ver código →</a>
+                  <a href="#" class="project-link">Demo →</a>
+                </div>
+              </div>
+              <p class="fn-close">}</p>
+            </article>
+
+            <article class="project-card">
+              <p class="fn-signature"><span class="kw">function</span> <span class="fn">loginNetflix</span>() {</p>
+              <div class="project-body">
+                <p class="project-desc">Réplica de la pantalla de inicio de sesión de Netflix, con validación de
+                  formulario y diseño adaptable a cualquier pantalla.</p>
+                <div class="tag-row">
+                  <span class="tag tag-sm">HTML</span>
+                  <span class="tag tag-sm">CSS</span>
+                  <span class="tag tag-sm">JavaScript</span>
+                </div>
+                <div class="project-links">
+                  <a href="#" class="project-link">Ver código →</a>
+                  <a href="#" class="project-link">Demo →</a>
+                </div>
+              </div>
+              <p class="fn-close">}</p>
+            </article>
+
+            <article class="project-card">
+              <p class="fn-signature"><span class="kw">function</span> <span class="fn">linternaAndroid</span>() {</p>
+              <div class="project-body">
+                <p class="project-desc">Aplicación Android nativa en Java que controla el flash de la cámara como
+                  linterna, con una interfaz mínima en un solo botón.</p>
+                <div class="tag-row">
+                  <span class="tag tag-sm">Java</span>
+                  <span class="tag tag-sm">Android</span>
+                </div>
+                <div class="project-links">
+                  <a href="#" class="project-link">Ver código →</a>
+                </div>
+              </div>
+              <p class="fn-close">}</p>
+            </article>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACTO ================= -->
+    <section class="section" id="contacto" data-section>
+      <p class="breadcrumb">~/portafolio/<span>contacto.txt</span></p>
+      <div class="section-body">
+        <div class="gutter" aria-hidden="true"></div>
+        <div class="content">
+          <h2 class="section-title"><span class="hash">#</span> Contacto</h2>
+          <p class="section-text">¿Tienes un proyecto en mente o una oportunidad remota? Escríbeme.</p>
+
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name">Nombre</label>
+              <input type="text" id="name" name="name" autocomplete="name" aria-describedby="name-error">
+              <p class="form-error" id="name-error" role="alert"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Correo</label>
+              <input type="email" id="email" name="email" autocomplete="email" aria-describedby="email-error">
+              <p class="form-error" id="email-error" role="alert"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Mensaje</label>
+              <textarea id="message" name="message" rows="4" aria-describedby="message-error"></textarea>
+              <p class="form-error" id="message-error" role="alert"></p>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Enviar mensaje</button>
+            <p class="form-success" id="form-success" role="status"></p>
+          </form>
+
+          <div class="contact-chips">
+            <a class="chip" href="mailto:[email protected]">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="M22 6l-10 7L2 6"></path>
+              </svg>
+              Correo
+            </a>
+            <a class="chip" href="#" target="_blank" rel="noopener">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12 2C6.48 2 2 6.58 2 12.25c0 4.5 2.87 8.32 6.84 9.67.5.1.68-.22.68-.48 0-.24-.01-1.04-.01-1.88-2.78.62-3.37-1.21-3.37-1.21-.46-1.18-1.11-1.5-1.11-1.5-.91-.63.07-.62.07-.62 1 .07 1.53 1.05 1.53 1.05.9 1.55 2.36 1.1 2.93.84.09-.66.35-1.1.63-1.36-2.22-.26-4.56-1.13-4.56-5.03 0-1.11.39-2.02 1.03-2.73-.1-.26-.45-1.31.1-2.73 0 0 .84-.27 2.75 1.04a9.4 9.4 0 0 1 5 0c1.91-1.31 2.75-1.04 2.75-1.04.55 1.42.2 2.47.1 2.73.64.71 1.03 1.62 1.03 2.73 0 3.91-2.35 4.77-4.58 5.02.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.81 0 .27.18.59.69.48A10.02 10.02 0 0 0 22 12.25C22 6.58 17.52 2 12 2z">
+                </path>
+              </svg>
+              GitHub
+            </a>
+            <a class="chip" href="#" target="_blank" rel="noopener">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14zM8.34 18v-7.6H5.7V18h2.64zM7.02 9.4a1.53 1.53 0 1 0 0-3.06 1.53 1.53 0 0 0 0 3.06zM18.3 18v-4.18c0-2.24-1.2-3.28-2.8-3.28-1.29 0-1.87.71-2.19 1.21v-1.04h-2.64c.04.78 0 8.3 0 8.3h2.64v-4.64c0-.25.02-.5.1-.68.2-.5.66-1.03 1.43-1.03.99 0 1.42.76 1.42 1.86V18h2.64z">
+                </path>
+              </svg>
+              LinkedIn
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= STATUS BAR / FOOTER ================= -->
+  <footer class="status-bar">
+    <div class="status-left">
+      <span class="status-chip">
+        <svg class="icon icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          aria-hidden="true">
+          <line x1="6" y1="3" x2="6" y2="15"></line>
+          <circle cx="18" cy="6" r="3"></circle>
+          <circle cx="6" cy="18" r="3"></circle>
+          <path d="M18 9a9 9 0 0 1-9 9"></path>
+        </svg>
+        main
+      </span>
+      <span class="status-chip">UTF-8</span>
+      <span class="status-chip">HTML · CSS · JS</span>
+    </div>
+    <div class="status-right">
+      <span id="status-year">© 2026 Carlos Mazo </span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>
